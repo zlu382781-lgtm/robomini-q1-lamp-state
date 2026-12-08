@@ -1,0 +1,122 @@
+[
+  {
+    "file": "on4_01.png",
+    "box": [
+      386,
+      231,
+      300,
+      300
+    ],
+    "expected": "Pending (4 lit)"
+  },
+  {
+    "file": "on4_02.png",
+    "box": [
+      506,
+      234,
+      300,
+      300
+    ],
+    "expected": "Pending (4 lit)"
+  },
+  {
+    "file": "on4_03.png",
+    "box": [
+      501,
+      237,
+      300,
+      300
+    ],
+    "expected": "Pending (4 lit)"
+  },
+  {
+    "file": "on2_01.png",
+    "box": [
+      397,
+      226,
+      300,
+      300
+    ],
+    "expected": "Active (2 lit)"
+  },
+  {
+    "file": "on2_02.png",
+    "box": [
+      394,
+      229,
+      300,
+      300
+    ],
+    "expected": "Active (2 lit)"
+  },
+  {
+    "file": "on2_03.png",
+    "box": [
+      506,
+      231,
+      300,
+      300
+    ],
+    "expected": "Active (2 lit)"
+  },
+  {
+    "file": "on2_04.png",
+    "box": [
+      503,
+      231,
+      300,
+      300
+    ],
+    "expected": "Active (2 lit)"
+  },
+  {
+    "file": "off_01.png",
+    "box": [
+      397,
+      229,
+      300,
+      300
+    ],
+    "expected": "No lit strips"
+  },
+  {
+    "file": "off_02.png",
+    "box": [
+      397,
+      229,
+      300,
+      300
+    ],
+    "expected": "No lit strips"
+  },
+  {
+    "file": "off_03.png",
+    "box": [
+      423,
+      231,
+      300,
+      300
+    ],
+    "expected": "No lit strips"
+  },
+  {
+    "file": "off_04.png",
+    "box": [
+      423,
+      234,
+      300,
+      300
+    ],
+    "expected": "No lit strips"
+  },
+  {
+    "file": "off_05.png",
+    "box": [
+      423,
+      234,
+      300,
+      300
+    ],
+    "expected": "No lit strips"
+  }
+]
